@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Массовое изменение цен</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Управление ценами</h1>
+            <p class="subtitle">Вариант 11: Массовое изменение цен</p>
+        </header>
+
+        <main>
+            <!-- Панель управления -->
+            <section class="controls">
+                <h2>Параметры изменения</h2>
+                <div class="input-group">
+                    <label>
+                        <input type="radio" name="changeType" value="percent" checked> На процент (%)
+                    </label>
+                    <label>
+                        <input type="radio" name="changeType" value="fixed"> На сумму (₽)
+                    </label>
+                </div>
+                
+                <div class="input-group">
+                    <input type="number" id="amountInput" placeholder="Введите значение (например, 10)" step="0.1">
+                    <select id="actionSelect">
+                        <option value="increase">Увеличить (+)</option>
+                        <option value="decrease">Уменьшить (-)</option>
+                    </select>
+                </div>
+                <button id="previewBtn" class="btn btn-secondary">Предпросмотр</button>
+            </section>
+
+            <!-- Таблица событий -->
+            <section class="events-section">
+                <table id="eventsTable">
+                    <thead>
+                        <tr>
+                            <th><input type="checkbox" id="selectAll"></th>
+                            <th>ID</th>
+                            <th>Название события</th>
+                            <th>Текущая цена</th>
+                            <th>Новая цена</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Сюда JS будет вставлять строки -->
+                        <tr><td colspan="5" style="text-align:center;">Загрузка данных...</td></tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- Кнопка сохранения -->
+            <div class="actions">
+                <button id="saveBtn" class="btn btn-primary" disabled>Применить изменения</button>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

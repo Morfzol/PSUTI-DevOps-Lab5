@@ -1,0 +1,6 @@
+PG_HOST=db
+PG_PORT=5432
+PG_DB_NAME=kazan_events
+PG_USER_NAME=postgres
+PG_USER_PASSWORD=postgres
+SEED_MODE=sample
